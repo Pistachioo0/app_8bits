@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "263717425279",
+    "project_id": "app-8bits",
+    "storage_bucket": "app-8bits.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:263717425279:android:2938e2bc4009d1e6316f4a",
+        "android_client_info": {
+          "package_name": "com.example.app_8bits"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKqP6iKIZcYjsU-tyx9523NRdxe-NxxiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
